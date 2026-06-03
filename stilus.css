@@ -1,0 +1,149 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: bisque;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 12px;
+    text-align: justify;
+    padding: 0;
+    margin: 0;
+}
+
+main{
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-areas: 
+    "h h h"
+    "n n n"
+    "as ar ar"
+    "f f f";
+    background-color: rgb(187, 159, 125);
+    justify-content: center;
+    max-width: 1200px 80%;
+}
+
+header{
+    grid-area: h;
+    background-color: rgb(85, 69, 51);
+    color: white;
+    font-weight: bold;
+    text-align: left;
+}
+
+nav{
+    grid-area: n;
+}
+
+nav ul{
+    list-style-type: none;
+}
+
+nav li{
+    text-align: center;
+    display: inline-block;
+    gap: 4px;
+    margin-right: 10px;
+    border-bottom: 1px solid black;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+nav li:hover{
+    background-color: rgb(85, 69, 51);
+}
+
+nav a{
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+}
+
+aside{
+    grid-area: as;
+    text-align: left;
+    color: black;
+    background-color: rgb(151, 147, 142);
+}
+
+aside h3{
+    font-style: italic;
+    font-weight: bold;
+    text-align: center;
+}
+
+article{
+    grid-area: ar;
+    color: black;
+    background-color: beige;
+}
+
+article h1{
+    font-weight: bold;
+    border-bottom: 1px solid gray;
+    padding-top: 20px;
+}
+
+article h2{
+    font-weight: bold;
+    border-bottom: 1px solid gray;
+    padding-top: 20px;
+}
+
+.kepek p{
+    color: black;
+    text-align: center;
+    font-weight: bold;
+}
+
+.kepek{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+img{
+    width: 100%;
+    border: 1px solid gray;
+    border-radius: 5%;
+    padding: 5px;
+    gap: 10px;
+}
+
+footer{
+    grid-area: f;
+    background-color: rgb(85, 69, 51);
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+
+@media screen and (max-width:600px) {
+    main{
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+        "h"
+        "n"
+        "ar"
+        "as"
+        "f";
+    }
+
+    .kepek{
+        grid-template-columns: 1fr;
+    }
+
+    aside h3{
+        font-size: calc(10px + 2vw);
+    }
+
+    article h1{
+        font-size: calc(10px + 2vw);
+    }
+
+    article h2{
+        font-size: calc(10px + 2vw);
+    }
+}
